@@ -141,3 +141,4 @@ dmypy.json
 *.tex
 *_deck.pdf
 *catboost_info/
+.devcontainer/
